@@ -24,6 +24,6 @@ WHERE s.ticker = 'JPM'
 ```bash
 git clone https://github.com/hxxisq/stock_market_performance_tracker.git
 cd stock_market_performance_tracker
-pip install -r Requirements.txt jupyter
-jupyter notebook "Stock Market Performance Tracker.ipynb"
+pip install -r requirements.txt jupyter
+jupyter notebook stock_tracker.ipynb
 ```
